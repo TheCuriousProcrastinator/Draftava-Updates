@@ -3,19 +3,18 @@
     <channel>
         <title>Draftava</title>
         <item>
-            <title>1.4.13</title>
-            <pubDate>Tue, 24 Nov 2026 18:40:07 -0500</pubDate>
-            <sparkle:version>476</sparkle:version>
-            <sparkle:shortVersionString>1.4.13</sparkle:shortVersionString>
+            <title>1.4.14</title>
+            <pubDate>Tue, 22 Dec 2026 13:57:42 -0500</pubDate>
+            <sparkle:version>477</sparkle:version>
+            <sparkle:shortVersionString>1.4.14</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Redesigned Compare toolbar with centered change navigation.
-- Toolbar controls remain stationary when toggling the Drafts sidebar.
-- Improved Sync Scroll controls and button readability.
-- Reduced redundant Markdown rendering, comparison calculations and highlight updates.
-- Improved editor resizing efficiency and cached word counts.
+            <description sparkle:format="markdown"><![CDATA[- Keep unaffected drafts accessible when a single draft has a recoverable iCloud conflict.
+- Preserve the latest local draft recovery across restarts without creating a new conflict copy on every edit.
+- Review competing text and explicitly resolve draft conflicts; preserve the competing versions in a local recovery archive.
+- Prevent resolution against stale content if the shared draft changes during review.
 ]]></description>
-            <enclosure url="https://github.com/TheCuriousProcrastinator/Draftava-Updates/releases/download/v1.4.13/Draftava-1.4.13.zip" length="5874345" type="application/octet-stream" sparkle:edSignature="r46LPH9Gc7Qlxn+ht2YQz9zN83ptV6HqwT/YhiktbQ4NHnqM9paAZGXrBvhbFy01mYxHsOr/uHv2JRnYrTxjDA=="/>
+            <enclosure url="https://github.com/TheCuriousProcrastinator/Draftava-Updates/releases/download/v1.4.14/Draftava-1.4.14.zip" length="5904696" type="application/octet-stream" sparkle:edSignature="yg2PkEFRp2mTWBjl9lSiKcPBHTOgGRXFEUQbaXxlxanrHkUse3vtz6KB+rS8Kwd95O3Uz4k84k7YM3p91EgtAQ=="/>
         </item>
     </channel>
 </rss>
